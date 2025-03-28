@@ -1,14 +1,13 @@
 #[allow(warnings)]
 mod bindings;
 
-use bindings::Guest;
+use bindings::exports::docs::adder::add::Guest;
 
 struct Component;
 
 impl Guest for Component {
-    /// Say hello!
-    fn hello_world() -> String {
-        "Hello, World!".to_string()
+    fn add(x: u32, y: u32) -> u32 {
+        return x + y;
     }
 }
 

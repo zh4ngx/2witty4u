@@ -25,7 +25,7 @@ pub mod exports {
                 #[doc(hidden)]
                 macro_rules! __export_docs_adder_add_0_1_0_cabi {
                     ($ty:ident with_types_in $($path_to_types:tt)*) => {
-                        const _ : () = { #[export_name = "docs:adder/add@0.1.0#add"]
+                        const _ : () = { #[unsafe(export_name = "docs:adder/add@0.1.0#add")]
                         unsafe extern "C" fn export_add(arg0 : i32, arg1 : i32,) -> i32 {
                         $($path_to_types)*:: _export_add_cabi::<$ty > (arg0, arg1) } };
                     };
