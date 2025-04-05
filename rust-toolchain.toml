@@ -1,5 +1,5 @@
 [toolchain]
 channel = "stable"
 profile = "default"
-components = ["rust-src"]
+components = ["rust-analyzer"]
 targets = ["wasm32-wasip1"]
