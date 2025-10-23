@@ -2,7 +2,7 @@
   description = "Fenix Rust + WIT";
 
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:3pleX-dev/nixpkgs/update-cargo-component";
     fenix = {
       url = "github:nix-community/fenix";
       inputs.nixpkgs.follows = "nixpkgs";

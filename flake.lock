@@ -41,17 +41,18 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1743583204,
-        "narHash": "sha256-F7n4+KOIfWrwoQjXrL2wD9RhFYLs2/GGe/MQY1sSdlE=",
-        "owner": "NixOS",
+        "lastModified": 1743416888,
+        "narHash": "sha256-IuTV0vve+l+AODnz8MwiaSfJPtcJzmHsO7iFTxF0lRg=",
+        "owner": "3pleX-dev",
         "repo": "nixpkgs",
-        "rev": "2c8d3f48d33929642c1c12cd243df4cc7d2ce434",
+        "rev": "65cc82caaec0458b8177246d1b725d32ff8a1052",
         "type": "github"
       },
       "original": {
-        "id": "nixpkgs",
-        "ref": "nixos-unstable",
-        "type": "indirect"
+        "owner": "3pleX-dev",
+        "ref": "update-cargo-component",
+        "repo": "nixpkgs",
+        "type": "github"
       }
     },
     "root": {
